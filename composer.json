@@ -1,0 +1,37 @@
+{
+    "name": "bamilawal/laravel-attendance-module",
+    "description": "A full-featured Laravel Attendance Module with period-aware marking, reports, PDF/Excel exports, and CLI/API support.",
+    "type": "library",
+    "license": "MIT",
+    "version": "1.0.0",
+    "keywords": ["laravel", "attendance", "school-management", "laravel-package", "cli", "api"],
+    "autoload": {
+        "psr-4": {
+            "Bamilawal\\AttendanceModule\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Bamilawal\\AttendanceModule\\Providers\\AttendanceServiceProvider"
+            ]
+        }
+    },
+    "authors": [
+        {
+            "name": "bamilawal",
+            "email": "delasoftng@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "laravel/framework": "^9.0|^10.0|^11.0|^12.0",
+        "maatwebsite/excel": "^3.1",
+        "barryvdh/laravel-dompdf": "^3.1"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^10.9"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
